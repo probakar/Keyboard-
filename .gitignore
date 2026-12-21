@@ -50,3 +50,4 @@ Thumbs.db
 # Local render dependencies and generated launch-film deliverables
 .venv/
 artifacts/
+video-motion/node_modules/

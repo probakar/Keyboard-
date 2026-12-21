@@ -45,7 +45,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Content-Type', mimetypes.guess_type(path.name)[0] or 'application/octet-stream')
         self.send_header('Accept-Ranges', 'bytes')
         self.send_header('Content-Length', str(length))
-        self.send_header('Cache-Control', 'public, max-age=300')
+        self.send_header('Cache-Control', 'no-store, no-cache, must-revalidate')
         if status == 206:
             self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
         self.end_headers()

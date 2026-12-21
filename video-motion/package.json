@@ -1,0 +1,13 @@
+{
+  "name": "astra-launch-film-motion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Node.js vector motion renderer for an unofficial GPT-6.3 Astra launch-film concept.",
+  "scripts": {
+    "render": "node render.mjs --final",
+    "draft": "node render.mjs --draft"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
