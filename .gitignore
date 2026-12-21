@@ -46,3 +46,7 @@ Thumbs.db
 
 # Kotlin
 .kotlin/
+
+# Local render dependencies and generated launch-film deliverables
+.venv/
+artifacts/
